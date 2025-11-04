@@ -1,0 +1,11 @@
+{
+    "name": "wawa",
+    "url" : "https://github.com/hackx2/wawa/",
+    "license": "LGPL",
+    "main": "wawa.Wawa",
+    "tags": ["wawa", "useless", "cat"],
+    "description": "wawa... wawawawaaaa!! WAWAWAAAA... wawa :3c",
+    "version": "1.0.0",
+    "releasenote": "Initial release",
+    "contributors": ["hackx2"]
+  }
